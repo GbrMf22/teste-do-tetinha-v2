@@ -1,0 +1,61 @@
+{
+  "muni_fuzil": {
+    "quantidade_produzida": 250,
+
+    "materiais": {
+      "dinheiro_sujo": 500,
+      "estojos_automaticos": 250,
+      "polvora": 48
+    }
+  },
+
+  "estojos_automaticos": {
+    "quantidade_produzida": 250,
+
+    "materiais": {
+      "dinheiro_sujo": 500,
+      "aluminio": 150,
+      "cobre": 160
+    }
+  },
+
+  "muni_sub": {
+    "quantidade_produzida": 250,
+
+    "materiais": {
+      "dinheiro_sujo": 400,
+      "estojos_semi_automaticos": 250,
+      "polvora": 30
+    }
+  },
+
+  "estojos_semi_automaticos": {
+    "quantidade_produzida": 250,
+
+    "materiais": {
+      "dinheiro_sujo": 350,
+      "aluminio": 105,
+      "cobre": 120
+    }
+  },
+
+  "muni_pistola": {
+    "quantidade_produzida": 250,
+
+    "materiais": {
+      "dinheiro_sujo": 250,
+      "estojo_municao": 250,
+      "polvora": 24
+    }
+  },
+
+  "estojo_municao": {
+    "quantidade_produzida": 250,
+
+    "materiais": {
+      "dinheiro_sujo": 250,
+      "aluminio": 75,
+      "cobre": 80
+    }
+  }
+}
